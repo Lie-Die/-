@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Мои заказы</h2>
+
+{% if orders %}
+    {% for order in orders %}
+        <div class="cart-item">
+            <p>Заказ №{{ order.id }}</p>
+            <p>Сумма: {{ order.total }} грн</p>
+        </div>
+    {% endfor %}
+{% else %}
+    <p>Нет заказов</p>
+{% endif %}
+
+{% endblock %}

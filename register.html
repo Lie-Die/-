@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="auth-box">
+        <h2>Регистрация</h2>
+
+        <form method="post">
+            <input type="text" name="username" placeholder="Логин" required>
+            <input type="password" name="password" placeholder="Пароль" required>
+
+            <button type="submit">Создать</button>
+        </form>
+
+        <p><a href="/login">Уже есть аккаунт?</a></p>
+    </div>
+</div>
+{% endblock %}
